@@ -1,12 +1,12 @@
 ---
-title: "Indirect Solar Dehydrator"
+title: "Hybrid Indirect Solar Dehydrator"
 date: 2026-08-07
 categories:
   - Research
   - Prototyping
 image:
-  path: /assets/images/Solar_Dehydrator_cad.png
-  alt: Indirect Solar Dehydrator
+  path: /assets/images/Hybrid_Solar_Dehydrator_Thumbnail.png
+  alt: Isometric CAD view of the hybrid indirect solar dehydrator
 math: true
 toc: true
 ---
@@ -41,6 +41,14 @@ _Early prototype built to test the concept_
 _Version 2 prototype_
 
 I have been using this prototype to run tests and get a rough idea of how the design may perform in Peru. The results show which conditions it works in and which upgrades the next version needs. I am now working on that next version.
+
+## Current Design
+
+![Isometric CAD view of the hybrid indirect solar dehydrator](/assets/images/Hybrid_Solar_Dehydrator_Isometric.png)
+_Isometric view of the current design_
+
+![Front CAD view of the hybrid indirect solar dehydrator](/assets/images/Hybrid_Solar_Dehydrator_Front.png){: w="500" }
+_Front view of the current design_
 
 {% comment %}
 Template sections kept for later. Nothing below renders on the site.

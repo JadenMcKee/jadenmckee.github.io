@@ -4,7 +4,7 @@ date: 2026-09-25
 categories:
   - Research
 image:
-  path: /assets/images/Revised_Experimental_Setup_3.png
+  path: /assets/images/Revised_Experimental_Setup_2.png
   alt: Revised evaporation experiment setup
 math: true
 toc: true
@@ -12,11 +12,11 @@ toc: true
 
 ## Project Overview
 
-For my Go Forth and Measure project in 2.671 (Measurement and Instrumentation), I am studying how the temperature of the surface holding the water and the relative humidity of the surrounding air affect how quickly water evaporates in a closed environment. This project is in progress, and I will add results here as the work continues.
+In this Project, I studied how the plate temperature of a water-supporting surface and the relative humidity of the ambient air affect the evaporation rate of water.
 
 ### Objective Question
 
-How do the temperature of a water-supporting surface and ambient relative humidity influence the rate of water evaporation?
+How do the surface temperature of a water-supporting surface and the ambient relative humidity affect the evaporation rate of water?
 
 ## Progress Report
 
@@ -33,3 +33,5 @@ How do the temperature of a water-supporting surface and ambient relative humidi
 </object>
 
 [Open the Research Poster in a new tab](/assets/pdf/GF_Poster_Final.pdf){: target="_blank" }
+
+## Research Paper
