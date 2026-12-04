@@ -173,37 +173,9 @@ Two stairways cut through the seating at opposite ends, letting actors emerge fr
 
 **Production:** *Far Away* · **Role:** Set Designer (with Aashrith Chejerla) · **Date:** December 3, 2026
 
-### Concept
+<iframe src="/assets/pdf/far-away-set-design.pdf#view=FitH" title="Far Away Set Design presentation" style="width: 100%; aspect-ratio: 16 / 10; border: 0;"></iframe>
 
-The design is a promenade staging: a continuous physical trail links every scene, and the audience walks between locations instead of staying seated. Lights black out between scenes so the audience can move to the next space, and repeated passes through similar spaces mark the passage of time.
-
-![Far Away concept](/assets/images/far-away/01-concept.jpg)
-
-### Location: Jupiter Factory
-
-The production is set in the Jupiter Factory in Pripyat. It opened in 1980, officially to make cassette recorders and parts, while its 3,500 workers reportedly also built military semiconductors. It is abandoned today inside the Chernobyl exclusion zone. Its mix of industry and hidden violence echoes the themes of the play.
-
-![Location: Jupiter Factory](/assets/images/far-away/02-location-jupiter-factory.jpg)
-
-### The Trail
-
-![The Trail: path linking Harper's House, the shack, and the hat factory](/assets/images/far-away/03-the-trail.jpg)
-
-### Harper's House
-
-![Harper's House](/assets/images/far-away/04-harpers-house.jpg)
-
-### The Hat Factory
-
-![The Hat Factory research images](/assets/images/far-away/05-hat-factory-research.jpg)
-
-![The Hat Factory rendering](/assets/images/far-away/06-hat-factory.jpg)
-
-### The Parade
-
-![The Parade](/assets/images/far-away/07-the-parade.jpg)
-
-[Open the full Far Away presentation (PDF) in a new tab](/assets/pdf/far-away-set-design.pdf){: target="_blank" }
+[Open the Far Away presentation (PDF) in a new tab](/assets/pdf/far-away-set-design.pdf){: target="_blank" }
 
 ---
 
