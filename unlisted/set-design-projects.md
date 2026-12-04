@@ -173,9 +173,9 @@ Two stairways cut through the seating at opposite ends, letting actors emerge fr
 
 **Production:** *Far Away* · **Role:** Set Designer (with Aashrith Chejerla) · **Date:** December 3, 2026
 
-<iframe src="/assets/pdf/far-away-set-design.pdf#view=FitH" title="Far Away Set Design presentation" style="width: 100%; aspect-ratio: 16 / 10; border: 0;"></iframe>
+<iframe src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fjadenmckee.github.io%2Fassets%2Fpptx%2Ffar-away-set-design.pptx" title="Far Away Set Design presentation" style="width: 100%; aspect-ratio: 16 / 10; border: 0;" allowfullscreen></iframe>
 
-[Open the Far Away presentation (PDF) in a new tab](/assets/pdf/far-away-set-design.pdf){: target="_blank" }
+[Download the Far Away presentation (PowerPoint)](/assets/pptx/far-away-set-design.pptx)
 
 ---
 
