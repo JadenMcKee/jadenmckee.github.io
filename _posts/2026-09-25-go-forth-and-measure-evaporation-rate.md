@@ -35,3 +35,9 @@ How do the surface temperature of a water-supporting surface and the ambient rel
 [Open the Research Poster in a new tab](/assets/pdf/GF_Poster_Final.pdf){: target="_blank" }
 
 ## Research Paper
+
+<object data="/assets/pdf/2.671-research-paper.pdf" type="application/pdf" width="100%" height="800">
+  <p>Your browser can't display the paper here. <a href="/assets/pdf/2.671-research-paper.pdf">Download the Research Paper (PDF)</a>.</p>
+</object>
+
+[Open the Research Paper in a new tab](/assets/pdf/2.671-research-paper.pdf){: target="_blank" }
